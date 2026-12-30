@@ -1,6 +1,7 @@
 
 import { useState } from 'react'
 import { motion } from 'framer-motion'
+
 import {
   Mail,
   ArrowUpRight,
@@ -45,7 +46,7 @@ const projects = [
     description:
       'A fitness tracking application focused on workout planning, nutrition tracking, progress monitoring, and personalized fitness experiences.',
     tags: ['React Native', 'Expo', 'TypeScript', 'AI'],
-    link: 'https://fittrack-ai.vercel.app',
+    link: 'https://fittrack-site.vercel.app/',
     accent: 'lime',
   },
   {
@@ -55,7 +56,7 @@ const projects = [
     description:
       'A music discovery and streaming experience designed around finding music that matches your mood, with song information and lyrics.',
     tags: ['React', 'TypeScript', 'API', 'Music'],
-    link: 'https://moodify.vercel.app',
+    link: 'https://moodify-site-chi.vercel.app/',
     accent: 'purple',
   },
 ]
